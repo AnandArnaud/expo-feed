@@ -6,7 +6,7 @@ A minimal authenticated mobile feed — log in, open a post, like it, log out.
 
 It is intentionally small. The user-action handlers log to the console.
 
-## User actions worth tracking
+## Key user actions
 
 log in · open post · like · log out
 
